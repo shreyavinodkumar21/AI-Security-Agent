@@ -28,5 +28,4 @@ diff -r test-suite/vulnerable test-suite/secure
 
 ## Developer
 **Shreya**
-
 *Aspiring AI Engineer | Final Year Student*
