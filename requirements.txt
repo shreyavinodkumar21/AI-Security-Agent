@@ -1,0 +1,10 @@
+# Web Framework for testing
+fastapi==0.109.0
+uvicorn==0.27.0
+
+# Security & Password Utilities (Suggested in your fixes)
+bcrypt==4.1.2
+python-dotenv==1.0.0
+
+# Database
+pysqlite3==0.5.2
